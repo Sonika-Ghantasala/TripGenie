@@ -1,0 +1,286 @@
+{
+  "destination": "Hyderabad",
+  "state_or_region": "Telangana",
+  "country": "India",
+  "general_information": "Hyderabad, the capital of Telangana, is famously known as the 'City of Pearls' and 'Cyberabad'. Established in 1591 by Muhammad Quli Qutb Shah along the banks of the Musi River, the city preserves over four centuries of Qutb Shahi and Asaf Jahi (Nizam) royal splendor alongside its cutting-edge global technology corridor in HITEC City. Hyderabad is celebrated for its imposing granite forts, monumental royal tombs, opulent palaces with Belgian crystal chandeliers, vibrant bazaars brimming with pearls and lac bangles, and a UNESCO-recognized gastronomy culture centered on dum-cooked biryani. The best time to visit is from October to March when days are pleasant and evenings cool.",
+  "local_food": [
+    {
+      "name": "Hyderabadi Dum Biryani",
+      "description": "World-famous regal dish prepared by layering fragrant long-grain basmati rice and raw spiced meat (kachhi gosht), slow-cooked sealed in a heavy-bottomed vessel (deg) over charcoal embers."
+    },
+    {
+      "name": "Hyderabadi Haleem",
+      "description": "A slow-cooked, GI-tagged savory porridge of shredded mutton, cracked wheat, lentils, aromatic spices, and pure desi ghee, garnished with fried onions, cashews, and lime juice."
+    },
+    {
+      "name": "Mirchi ka Salan",
+      "description": "A traditional spicy, nutty, and tangy curry made with slit green bhavnagri chillies simmered in a gravy of roasted peanuts, sesame seeds, tamarind, and coconut."
+    },
+    {
+      "name": "Double ka Meetha",
+      "description": "A signature Hyderabadi wedding dessert crafted from deep-fried crusty bread slices soaked in saffron-cardamom thickened milk (rabri) and garnished with roasted silvered dry fruits."
+    },
+    {
+      "name": "Irani Chai and Osmania Biscuits",
+      "description": "The quintessential Hyderabad afternoon ritual—sweet, creamy decoction tea paired with melt-in-mouth buttery, slightly salted round Osmania biscuits."
+    },
+    {
+      "name": "Pathar ka Gosht",
+      "description": "Succulent lamb fillets marinated with specialized spices and grilled directly on a wide slab of heated granite stone."
+    }
+  ],
+  "transportation_options": {
+    "arrival": {
+      "airports": [
+        "Rajiv Gandhi International Airport (HYD) at Shamshabad (~30 km south of central city, serviced by Pushpak airport liner AC coaches)"
+      ],
+      "railway_stations": [
+        "Secunderabad Junction (SC) - Primary hub for interstate and superfast express trains",
+        "Hyderabad Deccan Railway Station (Nampally - HYB) - Central city terminus",
+        "Kacheguda Railway Station (KCG) - Historic station with Nizam-era architecture"
+      ],
+      "bus_terminals": [
+        "Mahatma Gandhi Bus Station (MGBS) at Imlibun (one of India's largest bus interchanges)",
+        "Jubilee Bus Station (JBS) in Secunderabad"
+      ]
+    },
+    "local_transit": [
+      "Hyderabad Metro Rail network (Red Line, Blue Line, and Green Line spanning key residential, commercial, and tech districts)",
+      "TSRTC city bus fleet including regular, metro express, and AC electric city buses",
+      "Auto-rickshaws and shared autos (widely accessible; ensure meter activation or use app bookings)",
+      "App-based cab and bike taxi services (Uber, Ola, Rapido widely available across the twin cities)",
+      "MMTS (Multi-Modal Transport System) local suburban commuter trains linking Secunderabad, Hyderabad, and HITEC City"
+    ]
+  },
+  "travel_tips": [
+    "Plan your visits carefully around museum schedules: Salar Jung Museum and Chowmahalla Palace remain closed to visitors on Fridays.",
+    "Birla Mandir does not permit mobile phones, cameras, or leather bags inside; secure locker cloakrooms are available near the entrance steps.",
+    "Old City streets surrounding Charminar and Laad Bazaar are crowded and largely pedestrianized; hire an auto or take the metro to MGBS or Charminar station and explore on foot.",
+    "Bargain respectfully while shopping for lac bangles, pearls, and bridal textiles in Laad Bazaar and Madina Market.",
+    "Summer months (April to June) experience severe heat with temperatures often surpassing 42°C; carry sunscreen, sunglasses, and adequate hydration."
+  ],
+  "attractions": [
+    {
+      "attraction_id": "hyd_001",
+      "name": "Charminar",
+      "destination": "Hyderabad",
+      "area_or_location": "Charminar, Old City, Hyderabad",
+      "category": "historical",
+      "description": "Constructed in 1591 CE by Muhammad Quli Qutb Shah to commemorate the founding of Hyderabad and the eradication of a devastating plague, the Charminar stands as the global icon of Hyderabad. The square structure features four grand arches facing cardinal roads and four majestic 56-meter minarets with double balconies, surrounded by vibrant old-city bazaars.",
+      "visitor_interests": [
+        "iconic_landmarks",
+        "indo_islamic_architecture",
+        "heritage_walks",
+        "street_photography"
+      ],
+      "estimated_visit_duration": "1 - 1.5 hours",
+      "entry_fee_inr": 25,
+      "opening_hours": "09:30 - 17:30",
+      "transportation_information": "Located in the heart of Old City. Nearest metro station is MGBS (~2 km) or Charminar bus stop. Auto-rickshaws and city buses connect directly from Secunderabad and Nampally.",
+      "budget_category": "budget",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_002",
+      "name": "Golconda Fort",
+      "destination": "Hyderabad",
+      "area_or_location": "Ibrahim Bagh, Western Hyderabad",
+      "category": "historical",
+      "description": "A magnificent 16th-century fortress complex that served as the capital of the Qutb Shahi dynasty. Famed for its ingenious acoustic engineering—where a clap at the entrance portico (Fateh Darwaza) rings clearly at the hilltop Bala Hissar pavilion a kilometer away—the citadel was historically the world's premier market for legendary diamonds, including the Koh-i-Noor and Hope Diamond.",
+      "visitor_interests": [
+        "fortresses",
+        "military_acoustics",
+        "panoramic_views",
+        "sound_and_light_show"
+      ],
+      "estimated_visit_duration": "2.5 - 3.5 hours",
+      "entry_fee_inr": 25,
+      "opening_hours": "09:00 - 17:30",
+      "transportation_information": "Situated 11 km west of central Hyderabad. Readily accessible via city buses from Mehdipatnam, app cabs, and autos. Ample parking near the lower entrance gates.",
+      "budget_category": "budget",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_003",
+      "name": "Salar Jung Museum",
+      "destination": "Hyderabad",
+      "area_or_location": "Darulshifa, Southern Bank of Musi River",
+      "category": "museum",
+      "description": "One of India's three National Museums and one of the largest personal art collections in the world, gathered primarily by Mir Yousuf Ali Khan (Salar Jung III). Spread across 38 galleries, its rare artifacts include the 19th-century British musical clock, the double-sided wood sculpture of Mephistopheles and Margaretta, the veiled marble statue of Rebecca, and royal jade daggers belonging to Mughal emperors.",
+      "visitor_interests": [
+        "art_collections",
+        "sculpture",
+        "rare_antiquities",
+        "historical_manuscripts"
+      ],
+      "estimated_visit_duration": "3 - 4 hours",
+      "entry_fee_inr": 50,
+      "opening_hours": "10:00 - 17:00",
+      "transportation_information": "Located on the Musi River bank near Afzalgunj. Nearest metro station is MGBS (1 km walk or auto ride). City buses stop directly at Salar Jung Museum bus station.",
+      "budget_category": "budget",
+      "source_url": "https://salarjungmuseum.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_004",
+      "name": "Chowmahalla Palace",
+      "destination": "Hyderabad",
+      "area_or_location": "Motigallu, near Charminar, Old City",
+      "category": "historical",
+      "description": "The opulent official residence and seat of the Asaf Jahi Nizams of Hyderabad, completed during the reign of Afzal-ud-Daulah (Nizam V). Inspired by the Shah of Iran's palace in Tehran, this grand complex features four palaces (Chow-Mahalla), sprawling manicured gardens, the exquisite Khilwat Mubarak (Durbar Hall) illuminated by 19 Belgian crystal chandeliers, and an elite vintage car museum.",
+      "visitor_interests": [
+        "royal_residences",
+        "crystal_chandeliers",
+        "vintage_cars",
+        "nizam_heritage"
+      ],
+      "estimated_visit_duration": "1.5 - 2.5 hours",
+      "entry_fee_inr": 100,
+      "opening_hours": "10:00 - 17:00",
+      "transportation_information": "Located a short 10-minute walk south from Charminar. Best reached via auto or walking after visiting Charminar and Laad Bazaar.",
+      "budget_category": "budget",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_005",
+      "name": "Qutb Shahi Tombs",
+      "destination": "Hyderabad",
+      "area_or_location": "Ibrahim Bagh, near Golconda Fort",
+      "category": "historical",
+      "description": "A magnificent necropolis housing the mausoleums and mosques of the seven Qutb Shahi rulers who governed Golconda for over 170 years. Set within the serene Ibrahim Bagh gardens, the tombs showcase a blend of Persian, Pashtun, and Hindu architectural elements with vaulted domes, ornamental parapets, and granite plinths, meticulously conserved in partnership with the Aga Khan Trust for Culture.",
+      "visitor_interests": [
+        "historical_tombs",
+        "persian_architecture",
+        "garden_heritage",
+        "conservation"
+      ],
+      "estimated_visit_duration": "1.5 - 2 hours",
+      "entry_fee_inr": 30,
+      "opening_hours": "09:30 - 16:30",
+      "transportation_information": "Situated 1 km north of Golconda Fort's Banjara Gate. Conveniently clubbed with Golconda Fort via auto-rickshaw or taxi.",
+      "budget_category": "budget",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_006",
+      "name": "Hussain Sagar Lake and Buddha Statue",
+      "destination": "Hyderabad",
+      "area_or_location": "Tank Bund / Necklace Road",
+      "category": "nature",
+      "description": "A historic heart-shaped artificial lake built in 1563 by Ibrahim Quli Qutb Shah, connecting the twin cities of Hyderabad and Secunderabad. At its center on the Gibraltar Rock stands the world's tallest monolithic statue of Gautama Buddha, carved from a single slab of white granite measuring 18 meters in height. Visitors take motorized ferries across the waters to reach the island monument.",
+      "visitor_interests": [
+        "lake_promenade",
+        "monolithic_sculpture",
+        "boating",
+        "sunset_views",
+        "urban_parks"
+      ],
+      "estimated_visit_duration": "1.5 - 2 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "08:00 - 22:00",
+      "transportation_information": "Accessible via Necklace Road MMTS railway station or Ambedkar statue bus stop. Telangana Tourism operates regular boat shuttles from Lumbini Park jetty.",
+      "budget_category": "free",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_007",
+      "name": "Birla Mandir",
+      "destination": "Hyderabad",
+      "area_or_location": "Naubat Pahad, Khairatabad",
+      "category": "religious",
+      "description": "A gleaming Hindu temple constructed entirely from 2,000 tonnes of pure white Rajasthani marble atop the 85-meter-high Naubat Pahad hillock. Dedicated to Lord Venkateswara (Lord Vishnu), the temple synthesizes South Indian Dravidian and North Indian Nagara architectural traditions, offering panoramic cityscape views of Hussain Sagar Lake and Hyderabad city.",
+      "visitor_interests": [
+        "marble_architecture",
+        "spiritual_atmosphere",
+        "hilltop_views",
+        "cityscape"
+      ],
+      "estimated_visit_duration": "1 - 1.5 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "07:00 - 12:00, 15:00 - 21:00",
+      "transportation_information": "Located in central Hyderabad. Nearest metro is Lakdikapul (~1.5 km) or Assembly station. Autos and cabs drop passengers at the hill entrance gate.",
+      "budget_category": "free",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_008",
+      "name": "Ramoji Film City",
+      "destination": "Hyderabad",
+      "area_or_location": "Hayathnagar Mandal, Outer Ring Road",
+      "category": "adventure",
+      "description": "Certified by the Guinness World Records as the world's largest film studio complex, sprawling across nearly 2,000 acres. Founded in 1996, it offers guided studio tours, life-sized film sets (airports, railway stations, ancient temples, Mughal gardens), live stunt shows, action amphitheaters, and entertainment theme parks.",
+      "visitor_interests": [
+        "cinema_tourism",
+        "studio_sets",
+        "live_entertainment",
+        "family_attractions"
+      ],
+      "estimated_visit_duration": "Full day",
+      "entry_fee_inr": null,
+      "opening_hours": "09:00 - 17:30",
+      "transportation_information": "Situated approximately 30 km east of central Hyderabad along NH 65. TSRTC runs dedicated direct buses; private tourist taxis and pre-booked tour coaches operate daily.",
+      "budget_category": "moderate",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_009",
+      "name": "Nehru Zoological Park",
+      "destination": "Hyderabad",
+      "area_or_location": "Bahadurpura, near Mir Alam Tank",
+      "category": "nature",
+      "description": "One of India's premier and largest zoological gardens, spanning 380 acres adjacent to the historical Mir Alam Tank. Home to over 1,500 species of birds, reptiles, and mammals housed in expansive open-moated enclosures, it features dedicated lion and tiger safaris, a nocturnal animal house, a reptile house, and an aquarium.",
+      "visitor_interests": [
+        "wildlife_conservation",
+        "safari_rides",
+        "botanical_walks",
+        "family_outings"
+      ],
+      "estimated_visit_duration": "3 - 4 hours",
+      "entry_fee_inr": 70,
+      "opening_hours": "08:30 - 17:00",
+      "transportation_information": "Located 4 km south-west of Charminar in Bahadurpura. Well-connected by TSRTC direct buses from Koti, Secunderabad, and Mehdipatnam. Electric battery cars operate inside.",
+      "budget_category": "budget",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "hyd_010",
+      "name": "Laad Bazaar",
+      "destination": "Hyderabad",
+      "area_or_location": "Charminar, Old City",
+      "category": "food",
+      "description": "A historic, vibrant commercial street branching west from Charminar, operating continuously since the Qutb Shahi era. Renowned globally for artisanal handcrafted lac bangles studded with sparkling artificial stones, Basra pearls, traditional zari embroidery, bridal finery, and historic attar (natural perfume) distilleries, alongside street food stalls serving Irani chai and samosas.",
+      "visitor_interests": [
+        "traditional_crafts",
+        "shopping",
+        "lac_bangles",
+        "street_culture",
+        "perfumes"
+      ],
+      "estimated_visit_duration": "1 - 2 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "11:00 - 22:30",
+      "transportation_information": "Starts immediately adjacent to the Charminar monument. Pedestrian-only zone during core business hours; park vehicles at government parking lots near Charminar or Gulzar Houz.",
+      "budget_category": "free",
+      "source_url": "https://tourism.telangana.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    }
+  ]
+}

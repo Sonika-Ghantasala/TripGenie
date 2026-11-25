@@ -1,0 +1,267 @@
+{
+  "destination": "Manali",
+  "state_or_region": "Himachal Pradesh",
+  "country": "India",
+  "general_information": "Manali is a high-altitude Himalayan resort town perched at an elevation of 2,050 meters (6,726 feet) in the northern end of the Kullu Valley, along the banks of the Beas River. Named after the mythical Hindu sage Manu ('Manu-Alaya', meaning abode of Manu), the town serves as the adventure sports capital of Himachal Pradesh and the gateway to high-altitude trans-Himalayan journeys into Lahaul, Spiti, and Ladakh. Blessed with towering cedar and pine forests, apple orchards, snow-clad mountain passes, and traditional Kath Kuni wooden architectural gems, Manali attracts thrill-seekers, honeymooners, and mountain trekkers year-round. Best time to visit is October to February for snowfall, winter sports, and frozen landscapes, or March to June for pleasant alpine summer weather.",
+  "local_food": [
+    {
+      "name": "Siddu",
+      "description": "A traditional Himachali steamed bread prepared from fermented wheat dough stuffed with spiced crushed walnuts, poppy seeds, or paneer and soaked generously in pure hot desi ghee."
+    },
+    {
+      "name": "Kullu Trout Fish",
+      "description": "Fresh cold-water Himalayan river trout lightly seasoned with local spices, lemon juice, and shallow-fried in mustard oil to preserve its delicate flavor."
+    },
+    {
+      "name": "Chha Gosht",
+      "description": "A signature Himachali meat delicacy prepared by slow-cooking tender mutton in a flavorful yogurt and gram flour (besan) gravy infused with cardamom, bay leaves, and coriander."
+    },
+    {
+      "name": "Babru",
+      "description": "The Himachali mountain adaptation of the north Indian kachori, made with rolled wheat dough stuffed with soaked and spiced black gram (urad dal) paste, deep-fried until crisp."
+    },
+    {
+      "name": "Aktori",
+      "description": "A traditional festive pancake or cake delicacy prepared using buckwheat flour mixed with wheat flour, native to the neighboring Lahaul-Spiti valley and Kullu."
+    },
+    {
+      "name": "Mittha",
+      "description": "A traditional Himachali celebratory dessert made with fragrant rice cooked in sweetened sugar syrup, saffron, milk, and abundant dry fruits, customarily served as part of a traditional Dham feast."
+    }
+  ],
+  "transportation_options": {
+    "arrival": {
+      "airports": [
+        "Kullu-Manali Airport (KUU) at Bhuntar (~50 km south of Manali, with limited regional turboprop flights from Chandigarh and Delhi subject to weather)"
+      ],
+      "railway_stations": [
+        "Chandigarh Junction (CDG) - Major broad-gauge terminus (~310 km away)",
+        "Ambala Cantt Junction (UMB) - Alternative broad-gauge hub (~340 km away)",
+        "Joginder Nagar Railway Station - Narrow-gauge station (~160 km away via Kangra Valley railway)"
+      ],
+      "bus_terminals": [
+        "Manali Government Bus Stand on Mall Road (serviced by HRTC luxury Himsuta Scania/Volvo and ordinary buses)",
+        "Private Volvo bus parking terminus at Patlikuhl / Green Tax Barrier (for private overnight buses from Delhi and Chandigarh)"
+      ]
+    },
+    "local_transit": [
+      "Local tourist taxis operated by the Manali Taxi Operators Union (fixed union tariff cards for popular local and outstation circuits)",
+      "Auto-rickshaws (operating around Mall Road, Old Manali, and Vashisht)",
+      "Self-drive scooter and Royal Enfield motorcycle rentals (widely popular among solo travelers and motorbikers)",
+      "Himachal Road Transport Corporation (HRTC) local transit buses connecting Naggar, Kullu, Solang, and Keylong",
+      "Shared jeeps and sumos operating along arterial mountain roads"
+    ]
+  },
+  "travel_tips": [
+    "Rohtang Pass permits are mandatory for motorized vehicles and must be booked in advance online via the official portal (rohtangpermits.nic.in); permits are capped daily and the pass is closed on Tuesdays for maintenance.",
+    "Pack thermal wear and woolens in layers regardless of the travel season, as high-altitude winds at Solang, Atal Tunnel, and Rohtang cause sharp temperature plunges.",
+    "During winter snowfall (December to February), vehicles heading past Solang Valley often require snow chains fitted to the drive wheels; engage experienced mountain taxi drivers.",
+    "Acclimatize adequately on day one before engaging in demanding treks or traveling immediately across high mountain passes above 10,000 feet.",
+    "Old Manali features narrow, steep lanes unsuitable for large vehicles; explore Old Manali's cafe strip and temples on foot."
+  ],
+  "attractions": [
+    {
+      "attraction_id": "man_001",
+      "name": "Hadimba Temple (Dhungri Temple)",
+      "destination": "Manali",
+      "area_or_location": "Dhungri Forest, Manali",
+      "category": "religious",
+      "description": "An ancient 16th-century wooden temple dedicated to Hidimba Devi, wife of Pandava prince Bhima from the Mahabharata epic. Built in 1553 CE by Raja Bahadur Singh, the temple stands within an enchanting sanctuary of giant deodar (Himalayan cedar) trees. It features an extraordinary four-tiered pagoda-style timber roof, exquisitely carved wooden lintels depicting Hindu deities, animal motifs, and an sanctum built over a sacred natural rock cave.",
+      "visitor_interests": [
+        "ancient_temples",
+        "timber_pagoda_architecture",
+        "cedar_forests",
+        "mythology",
+        "photography"
+      ],
+      "estimated_visit_duration": "1 - 1.5 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "08:00 - 18:00",
+      "transportation_information": "Situated 2 km uphill from Manali Mall Road. Reachable by a pleasant 20-minute forest walk, auto-rickshaw, or private taxi.",
+      "budget_category": "free",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "man_002",
+      "name": "Solang Valley",
+      "destination": "Manali",
+      "area_or_location": "Solang, 14 km North of Manali",
+      "category": "adventure",
+      "description": "A picturesque side valley at an altitude of 2,560 meters, Solang Valley is Himachal's premier adventure sports destination. In summer, the grassy valley floor hosts paragliding flights, zorbing, ATV quad biking, and zip-lining, while winter transforms the slopes into a natural ski resort equipped with training runs and the Solang ropeway (gondola cable car) offering 360-degree views of snow-capped peaks.",
+      "visitor_interests": [
+        "paragliding",
+        "skiing",
+        "ropeway_cable_car",
+        "snow_activities",
+        "mountain_vistas"
+      ],
+      "estimated_visit_duration": "3 - 5 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "09:00 - 18:00",
+      "transportation_information": "Located 14 km north of Manali along the Leh-Manali highway. Accessible via private taxis, union cabs, and regular HRTC local buses running from Manali bus stand.",
+      "budget_category": "free",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "man_003",
+      "name": "Rohtang Pass",
+      "destination": "Manali",
+      "area_or_location": "Pir Panjal Range, 51 km from Manali",
+      "category": "nature",
+      "description": "A legendary high-altitude mountain pass perched at 3,978 meters (13,051 feet) on the Pir Panjal Range of the Himalayas, connecting the Kullu Valley with the dry, high-altitude desert of Lahaul and Spiti. Renowned for dramatic snow fields, sheer precipices, glacial vistas, and high-altitude winds, Rohtang offers an exhilarating encounter with raw alpine nature.",
+      "visitor_interests": [
+        "high_altitude_pass",
+        "snow_landscapes",
+        "panoramic_glaciers",
+        "adventure_drive"
+      ],
+      "estimated_visit_duration": "Half day to Full day",
+      "entry_fee_inr": null,
+      "opening_hours": "06:00 - 16:00 (Subject to seasonal road clearance; closed Tuesdays for maintenance)",
+      "transportation_information": "Located 51 km from Manali. Access requires mandatory online vehicle permits issued by the Himachal government; travel is exclusively via union taxis or permit-holding tourist vehicles.",
+      "budget_category": "moderate",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "man_004",
+      "name": "Atal Tunnel & Sissu (Lahaul Valley)",
+      "destination": "Manali",
+      "area_or_location": "Rohtang Ridge to Sissu, Lahaul",
+      "category": "adventure",
+      "description": "An astonishing engineering triumph, the Atal Tunnel is a 9.02 km long horseshoe-shaped highway tunnel bored under the Rohtang Pass at an altitude exceeding 3,000 meters (10,000 feet)—making it one of the longest highway tunnels at this altitude globally. Passing through the tunnel transports travelers from the lush green Kullu Valley straight into the dramatic, windswept moonscapes of Sissu in Lahaul Valley, featuring the breathtaking Palden Lhamo waterfall.",
+      "visitor_interests": [
+        "modern_engineering",
+        "trans_himalayan_scenery",
+        "waterfalls",
+        "lahaul_culture"
+      ],
+      "estimated_visit_duration": "4 - 6 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "Open 24 hours",
+      "transportation_information": "South Portal is 28 km north of Manali via Dhundi. Reachable by private cab, union taxi, or HRTC buses heading toward Keylong.",
+      "budget_category": "free",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "man_005",
+      "name": "Vashisht Hot Water Springs and Temple",
+      "destination": "Manali",
+      "area_or_location": "Vashisht Village, East Bank of Beas River",
+      "category": "religious",
+      "description": "A tranquil village situated across the Beas River, named after Sage Vashisht, the Kula Guru of Lord Rama. The village is centered around an ancient stone temple featuring intricate timber carvings and natural sulfur-rich thermal springs believed to possess medicinal and therapeutic healing properties, complete with separate public indoor stone bathing kunds for men and women.",
+      "visitor_interests": [
+        "thermal_springs",
+        "ancient_temple",
+        "wooden_architecture",
+        "cultural_village"
+      ],
+      "estimated_visit_duration": "1 - 1.5 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "07:00 - 13:00, 14:00 - 21:00",
+      "transportation_information": "Located 3 km from Manali town. Easily accessible by auto-rickshaw (10 minutes) or a brisk scenic uphill walk across the river bridge.",
+      "budget_category": "free",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "man_006",
+      "name": "Jogini Waterfall",
+      "destination": "Manali",
+      "area_or_location": "Near Vashisht Village, Kullu Valley",
+      "category": "nature",
+      "description": "A multi-tiered natural waterfall cascading approximately 150 feet down sheer granite cliffs into a sacred pool. Revered locally as a feminine spiritual realm (Joginis/village deities), it is reached via a picturesque 3 km nature trail beginning at Vashisht village that winds gently through apple orchards, small streams, and deodar woods, yielding panoramic views of the roaring Beas River below.",
+      "visitor_interests": [
+        "nature_trekking",
+        "waterfalls",
+        "apple_orchards",
+        "valley_panoramas",
+        "serenity"
+      ],
+      "estimated_visit_duration": "2.5 - 3.5 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "06:00 - 18:00",
+      "transportation_information": "Trek starts directly from Vashisht Village (3 km from Manali). No motorized access beyond the village; walking trail is well-trodden and moderately easy.",
+      "budget_category": "free",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "man_007",
+      "name": "Manu Temple",
+      "destination": "Manali",
+      "area_or_location": "Old Manali Village",
+      "category": "religious",
+      "description": "Believed to be the only temple in India dedicated to Sage Manu, the ancient lawgiver and progenitor of humanity in Hindu belief, who stepped ashore here after the great deluge. Reconstructed in traditional pagoda-style wood and stone, the temple crowns the top of Old Manali hill, overlooking terraced hillsides, traditional wooden mud homes, and the Manalsu river stream.",
+      "visitor_interests": [
+        "mythology",
+        "pagoda_architecture",
+        "old_manali_culture",
+        "scenic_views"
+      ],
+      "estimated_visit_duration": "1 hour",
+      "entry_fee_inr": 0,
+      "opening_hours": "06:00 - 19:00",
+      "transportation_information": "Located 3 km uphill from the main bus stand in Old Manali. Reachable by auto-rickshaw or an enjoyable walk through Old Manali's quirky cafe street.",
+      "budget_category": "free",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "man_008",
+      "name": "Naggar Castle",
+      "destination": "Manali",
+      "area_or_location": "Naggar, Kullu Valley (~21 km from Manali)",
+      "category": "historical",
+      "description": "A magnificent 15th-century medieval fortress castle built by Raja Sidh Singh around 1460 CE, serving as the former seat of the Kullu royal rulers. Built in the earthquake-resistant Kath Kuni architectural style utilizing interlocking stone slabs and alternating wooden beams without iron nails, the castle overlooks the Beas River and houses an art gallery, ancient wood carvings, and a heritage hotel managed by HPTDC.",
+      "visitor_interests": [
+        "kath_kuni_architecture",
+        "medieval_castles",
+        "art_galleries",
+        "kullu_heritage",
+        "river_valley_views"
+      ],
+      "estimated_visit_duration": "1.5 - 2.5 hours",
+      "entry_fee_inr": 30,
+      "opening_hours": "07:00 - 19:00",
+      "transportation_information": "Situated 21 km south of Manali along the left bank road toward Kullu. Accessible by regular HRTC buses, auto-rickshaws, or day taxis.",
+      "budget_category": "budget",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "man_009",
+      "name": "Mall Road & Gadhan Thekchhokling Gompa",
+      "destination": "Manali",
+      "area_or_location": "Central Manali",
+      "category": "food",
+      "description": "The bustling commercial and pedestrian heartbeat of Manali, lined with woolen emporiums selling authentic Kullu shawls, wooden handicrafts, dry fruits, and Himachali bakeries. A short stroll away stands the Gadhan Thekchhokling Gompa, a serene Tibetan Buddhist monastery constructed in 1960, featuring ornate murals, prayer wheels, and a majestic gilded statue of Lord Buddha.",
+      "visitor_interests": [
+        "tibetan_monasteries",
+        "shopping",
+        "kullu_shawls",
+        "mountain_cafes",
+        "evening_strolls"
+      ],
+      "estimated_visit_duration": "1.5 - 2 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "06:00 - 20:30",
+      "transportation_information": "Located in central Manali. Mall Road is strictly a pedestrian-only zone where motorized vehicles are prohibited; parking lots are located at both ends.",
+      "budget_category": "free",
+      "source_url": "https://himachaltourism.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    }
+  ]
+}

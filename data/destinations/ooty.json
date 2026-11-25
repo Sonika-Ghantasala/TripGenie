@@ -1,0 +1,269 @@
+{
+  "destination": "Ooty",
+  "state_or_region": "Tamil Nadu",
+  "country": "India",
+  "general_information": "Ooty, officially known as Udhagamandalam, is the headquarters of the Nilgiris district in Tamil Nadu, nestled at an elevation of 2,240 meters (7,350 feet) in the Nilgiri Hills of the Western Ghats. Universally crowned the 'Queen of Hill Stations', Ooty was established in the early 19th century by John Sullivan, the British Collector of Coimbatore, as a summer retreat for the Madras Presidency. The landscape is characterized by sprawling emerald tea plantations, aromatic eucalyptus and shola forests, misty blue mountain peaks, British-era stone churches, and the legendary UNESCO World Heritage Nilgiri Mountain Railway toy train. Best time to visit is from October to June, with the annual summer flower festival occurring each May.",
+  "local_food": [
+    {
+      "name": "Ooty Varkey",
+      "description": "A crisp, flaky, multi-layered traditional Nilgiri crusty pastry biscuit made with wheat flour, semolina, sugar, and vegetable fat, baked in historic wood-fired ovens and paired with steaming tea."
+    },
+    {
+      "name": "Nilgiri Orthodox Tea",
+      "description": "World-renowned aromatic orthodox black, green, and white teas cultivated at high elevations in the Nilgiri ranges, famous for their bright golden liquor and floral bouquet."
+    },
+    {
+      "name": "Artisanal Homemade Chocolates",
+      "description": "Handcrafted truffles, fudge, roasted almond bars, and dark chocolate concoctions made by heritage local chocolatiers across Charing Cross and Commercial Road."
+    },
+    {
+      "name": "Traditional South Indian Thali",
+      "description": "Authentic Tamil Nadu vegetarian feast served on a fresh banana leaf, featuring steamed ponni rice, drumstick sambar, pepper rasam, vegetable kootu, poriyal, curd, and crisp appalam."
+    },
+    {
+      "name": "Nilgiri Korma",
+      "description": "A distinctive, mildly spiced mountain curry flavored with ground coriander leaves, fresh mint, green chillies, coconut paste, and poppy seeds, cooked with vegetables or tender mutton."
+    },
+    {
+      "name": "Fresh Nilgiri English Vegetables & Strawberries",
+      "description": "Crisp local produce including crunchy sweet baby carrots, freshly harvested beetroot, seasonal strawberries, and plums sold fresh along hill roadsides."
+    }
+  ],
+  "transportation_options": {
+    "arrival": {
+      "airports": [
+        "Coimbatore International Airport (CJB) - ~88 km south-east of Ooty (approx. 3-3.5 hours drive via Mettupalayam)"
+      ],
+      "railway_stations": [
+        "Udhagamandalam Railway Station (UAM) - Nilgiri Mountain Railway (Toy Train) hill terminal",
+        "Mettupalayam Railway Station (MTP) - Broad-gauge railhead connected to Chennai and Coimbatore (~51 km)",
+        "Coimbatore Junction (CBE) - Major broad-gauge transit gateway (~89 km)"
+      ],
+      "bus_terminals": [
+        "Ooty Central Bus Stand / Main Bus Stand (adjacent to the railway station, serviced by TNSTC and KSRTC interstate buses from Bengaluru and Mysuru)"
+      ]
+    },
+    "local_transit": [
+      "Local tourist taxis with fixed-point union rates for local and outstation sightseeing circuits",
+      "Auto-rickshaws for short transit between Commercial Road, Charing Cross, and bus station",
+      "Tamil Nadu State Transport Corporation (TNSTC) town buses serving Pykara, Coonoor, Kotagiri, and Doddabetta",
+      "Self-drive two-wheeler scooter rentals available from town travel agencies",
+      "Nilgiri Mountain Railway toy train shuttle services between Ooty, Aruvankadu, and Coonoor"
+    ]
+  },
+  "travel_tips": [
+    "Toy train tickets on the UNESCO Nilgiri Mountain Railway (Mettupalayam to Ooty) are in extreme demand and sell out months in advance on IRCTC; book well ahead or arrive early at Mettupalayam/Ooty station for unreserved daily counters.",
+    "Single-use plastic bottles, plastic packaging, and plastic carry bags are strictly prohibited across the entire Nilgiris district; carry reusable metal or glass water flasks and cloth tote bags.",
+    "A mandatory online e-pass system is enforced for outstation private vehicles entering the Nilgiris district during peak seasons (mandated by Madras High Court guidelines); generate the digital pass before driving.",
+    "Carry light woolens and windbreakers during summer, and heavier thermal jackets during winter (November to February) when early morning temperatures can dip near freezing.",
+    "Driving along the 36 hairpin bends of the Kalhatty ghat road (connecting Masinagudi/Mysuru to Ooty) requires low gear and extreme caution; novice mountain drivers should use the Gudalur route."
+  ],
+  "attractions": [
+    {
+      "attraction_id": "oot_001",
+      "name": "Government Botanical Garden",
+      "destination": "Ooty",
+      "area_or_location": "Vannarapettai, Ooty",
+      "category": "nature",
+      "description": "Established in 1848 by the Marquis of Tweeddale and designed by Kew gardener William Graham McIvor, this sprawling 55-acre public garden ascends the lower slopes of Doddabetta Peak. Divided into six distinct sections—the Lower Garden, New Garden, Italian Garden, Conservatory, Fountain Terrace, and Nurseries—it houses over a thousand exotic flora species, expansive manicured lawns, a 20-million-year-old fossilized tree trunk, and hosts the annual May Flower Show.",
+      "visitor_interests": [
+        "botanical_collections",
+        "fossil_tree",
+        "flower_gardens",
+        "heritage_landscapes",
+        "nature_walks"
+      ],
+      "estimated_visit_duration": "2 - 3 hours",
+      "entry_fee_inr": 40,
+      "opening_hours": "07:00 - 18:30",
+      "transportation_information": "Located 2.5 km from Ooty Railway Station and Main Bus Stand. Easily accessible by local town bus, auto-rickshaw, or taxi.",
+      "budget_category": "budget",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "oot_002",
+      "name": "Nilgiri Mountain Railway (Toy Train)",
+      "destination": "Ooty",
+      "area_or_location": "Udhagamandalam Railway Station",
+      "category": "historical",
+      "description": "Inscribed as a UNESCO World Heritage Site under the Mountain Railways of India in 2005, this historic meter-gauge railway was completed in 1908. Relying on an ingenious Swiss Abt rack-and-pinion system between Kallar and Coonoor, the steam-hauled train traverses 46 km, passing through 16 dark tunnels, over 250 bridges, and navigating steep mountain curves framed by rolling tea gardens and cascading waterfalls.",
+      "visitor_interests": [
+        "unesco_heritage",
+        "steam_locomotives",
+        "mountain_railways",
+        "scenic_views",
+        "historic_engineering"
+      ],
+      "estimated_visit_duration": "3 - 5 hours",
+      "entry_fee_inr": null,
+      "opening_hours": "Subject to Southern Railway timetable (typically departs early morning and afternoon)",
+      "transportation_information": "Originates at Mettupalayam Junction and terminates at Udhagamandalam (Ooty) Railway Station in the center of town. Bookings available via IRCTC.",
+      "budget_category": "budget",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "oot_003",
+      "name": "Ooty Lake & Boat House",
+      "destination": "Ooty",
+      "area_or_location": "North Lake Road, Ooty",
+      "category": "nature",
+      "description": "An artificial L-shaped lake extending over 65 acres, constructed in 1824 by John Sullivan by damming the mountain streams flowing down the valley. Surrounded by towering eucalyptus groves, the Tamil Nadu Tourism Development Corporation (TTDC) boat house offers pedal boating, motor boating, row boats, a lakeside mini-train ride, and cycling tracks along the scenic perimeter.",
+      "visitor_interests": [
+        "boating",
+        "lakeside_walks",
+        "mini_train",
+        "cycling",
+        "family_entertainment"
+      ],
+      "estimated_visit_duration": "1.5 - 2.5 hours",
+      "entry_fee_inr": 15,
+      "opening_hours": "09:00 - 18:00",
+      "transportation_information": "Located 1 km from Ooty Railway Station and central bus stand. Accessible on foot, via auto-rickshaw, or by tourist taxi.",
+      "budget_category": "budget",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "oot_004",
+      "name": "Doddabetta Peak",
+      "destination": "Ooty",
+      "area_or_location": "Ooty-Kotagiri Road, Nilgiri Hills",
+      "category": "nature",
+      "description": "The highest summit in the Nilgiri Hills and Tamil Nadu, towering at an altitude of 2,637 meters (8,650 feet) at the junction of the Western and Eastern Ghats. Surrounded by reserved shola forests and rhododendron trees, the summit features a two-story octagonal Telescope House operated by TTDC that affords sweeping 360-degree vistas across the mist-shrouded valleys and distant Coimbatore plains.",
+      "visitor_interests": [
+        "highest_peak",
+        "telescope_house",
+        "panoramic_views",
+        "shola_forests",
+        "photography"
+      ],
+      "estimated_visit_duration": "1 - 2 hours",
+      "entry_fee_inr": 10,
+      "opening_hours": "09:00 - 18:00",
+      "transportation_information": "Located 9 km east of Ooty along the Kotagiri road. Reachable by private tourist taxi, shared cab, or TNSTC hill buses running from Ooty central bus terminal.",
+      "budget_category": "budget",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "oot_005",
+      "name": "Government Rose Garden",
+      "destination": "Ooty",
+      "area_or_location": "Elk Hill Slopes, Vijayanagaram, Ooty",
+      "category": "nature",
+      "description": "India's largest rose sanctuary, established in 1995 on the terraced slopes of Elk Hill at an elevation of 2,200 meters. Spanning over 10 acres across five curved terraces, the garden cultivates more than 20,000 varieties of roses representing over 2,200 cultivars, including miniature roses, ramblers, hybrid teas, floribundas, and rare green and black roses. Awarded the 'Garden of Excellence' by the World Federation of Rose Societies.",
+      "visitor_interests": [
+        "rose_varieties",
+        "terraced_gardens",
+        "horticulture",
+        "photography",
+        "fragrant_walks"
+      ],
+      "estimated_visit_duration": "1.5 - 2 hours",
+      "entry_fee_inr": 40,
+      "opening_hours": "08:30 - 18:00",
+      "transportation_information": "Situated 1.5 km from Charing Cross and 3 km from the main bus stand. Easily reachable by auto-rickshaw or taxi.",
+      "budget_category": "budget",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "oot_006",
+      "name": "Pykara Falls and Lake",
+      "destination": "Ooty",
+      "area_or_location": "Pykara, Ooty-Mysore Road",
+      "category": "nature",
+      "description": "The sacred river of the indigenous Toda community, the Pykara River rises from Mukurthi Peak and flows gracefully through rolling downs before breaking into two cascading waterfalls dropping downstream through natural granite boulders. Upstream, the tranquil Pykara Lake features a TTDC boat house offering motorboat and speed-boat excursions through pristine forested hills.",
+      "visitor_interests": [
+        "waterfalls",
+        "lake_boating",
+        "shola_forests",
+        "nature_walks",
+        "peaceful_scenery"
+      ],
+      "estimated_visit_duration": "2 - 3 hours",
+      "entry_fee_inr": 10,
+      "opening_hours": "08:30 - 17:30",
+      "transportation_information": "Located 21 km northwest of Ooty on the highway toward Gudalur/Mysuru. Connected by regular TNSTC buses to Gudalur and readily covered on day taxi sightseeing circuits.",
+      "budget_category": "budget",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "oot_007",
+      "name": "Tea Museum & Factory (Dodabetta Tea Factory)",
+      "destination": "Ooty",
+      "area_or_location": "Doddabetta Road, Ooty",
+      "category": "museum",
+      "description": "Situated amidst scenic rolling tea plantations near Doddabetta, this functional tea museum and factory provides visitors with an educational step-by-step walkthrough of tea manufacturing—from the freshly plucked green tea leaf, withering, rolling, fermenting, and CTC drying, to sorting and packaging. Includes tea tasting sessions and an adjoining artisan chocolate processing unit.",
+      "visitor_interests": [
+        "tea_production",
+        "factory_tours",
+        "tea_tasting",
+        "artisanal_chocolates",
+        "shopping"
+      ],
+      "estimated_visit_duration": "1 - 1.5 hours",
+      "entry_fee_inr": 10,
+      "opening_hours": "09:00 - 18:30",
+      "transportation_information": "Located ~4 km from Ooty town center en route to Doddabetta Peak. Conveniently combined with Doddabetta visits using local taxis or autos.",
+      "budget_category": "budget",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "oot_008",
+      "name": "Avalanche Lake & Emerald Lake",
+      "destination": "Ooty",
+      "area_or_location": "Avalanche Valley, ~26 km South of Ooty",
+      "category": "nature",
+      "description": "Formed naturally in the early 19th century following a massive hillside landslide (avalanche), Avalanche Lake and the neighboring Emerald Lake are pristine freshwater lakes nestled in the deep southern Nilgiri valleys. Framed by thick rhododendron, orchid, and magnolia sholas, the area is an eco-sanctuary accessed via designated Tamil Nadu Forest Department safari vehicles, offering trout fishing and serene untouched nature.",
+      "visitor_interests": [
+        "pristine_lakes",
+        "forest_safaris",
+        "trout_hatchery",
+        "birdwatching",
+        "eco_tourism"
+      ],
+      "estimated_visit_duration": "3 - 5 hours",
+      "entry_fee_inr": null,
+      "opening_hours": "09:00 - 15:00",
+      "transportation_information": "Located 26 km south of Ooty. Visitors drive or take a cab to the Forest Department Avalanche checkpost, where entry is strictly regulated via authorized department safari buses.",
+      "budget_category": "moderate",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "oot_009",
+      "name": "St. Stephen's Church",
+      "destination": "Ooty",
+      "area_or_location": "Club Road, near Upper Bazaar, Ooty",
+      "category": "historical",
+      "description": "One of the oldest Christian churches in the Nilgiris district, consecrated in 1830 by the Bishop of Calcutta. Built in the Gothic Revival style, its massive timber beams and ceiling trusses were sourced from Tipu Sultan's Lal Bagh palace at Srirangapatna and hauled over 120 km up the Sigur Ghat by royal elephants. Features magnificent stained-glass windows, a historic pipe organ, and a tranquil colonial cemetery.",
+      "visitor_interests": [
+        "colonial_history",
+        "gothic_architecture",
+        "stained_glass",
+        "heritage_walks"
+      ],
+      "estimated_visit_duration": "45 minutes - 1 hour",
+      "entry_fee_inr": 0,
+      "opening_hours": "10:00 - 13:00, 15:00 - 17:00",
+      "transportation_information": "Located in upper Ooty near the Nilgiri Library and Club Road, just 1.5 km from Ooty railway station. Accessible by auto-rickshaw or walking.",
+      "budget_category": "free",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    }
+  ]
+}

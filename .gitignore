@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Tool Caches & Intermediate Data
+.cache/
+*.log
+
+# Vector Database (Local persistence)
+# chroma_db/ is excluded from git so users build it freshly via build_vector_store.py
+# Uncomment if you prefer not to commit the sqlite database:
+# chroma_db/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

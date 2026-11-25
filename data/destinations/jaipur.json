@@ -1,0 +1,291 @@
+{
+  "destination": "Jaipur",
+  "state_or_region": "Rajasthan",
+  "country": "India",
+  "general_information": "Jaipur, the capital and largest city of Rajasthan, is world-famous as the 'Pink City' due to the distinctive terracotta pink lime wash applied across its historic walled city to welcome the Prince of Wales in 1876. Founded in 1727 by the astronomer-king Maharaja Sawai Jai Singh II, Jaipur was one of India's earliest planned cities based on Vastu Shastra and ancient grid principles. It forms India's celebrated Golden Triangle tourist circuit alongside Delhi and Agra. Recognized as a UNESCO World Heritage City, Jaipur is renowned for its formidable hill forts, grand Rajput palaces, astronomical stone observatories, vibrant bazaars specializing in gemstones and block-printed textiles, and rich Rajput culinary traditions. The ideal travel season is October through March.",
+  "local_food": [
+    {
+      "name": "Dal Baati Churma",
+      "description": "The quintessential Rajasthani thali staple consisting of hard baked wheat rolls (baati) dipped in pure ghee, served alongside spicy mixed lentil stew (panchmel dal) and sweet, crumbly crushed wheat confection (churma)."
+    },
+    {
+      "name": "Pyaaz Kachori",
+      "description": "Crisp, flaky, deep-fried pastry pocket packed with a spicy, aromatic filling of seasoned sauteed onions, ginger, and cumin, famously served with sweet tamarind and spicy mint chutneys."
+    },
+    {
+      "name": "Ghevar",
+      "description": "A traditional Rajasthani disc-shaped honeycomb sweet pastry made from refined flour, soaked in saffron-infused sugar syrup, and often layered with thick rabri and toasted pistachios."
+    },
+    {
+      "name": "Laal Maas",
+      "description": "A fiery, traditional Rajput royal mutton curry prepared in mustard oil with hot Mathania red chillies, garlic, and whole spices."
+    },
+    {
+      "name": "Ker Sangri",
+      "description": "A dry desert delicacy prepared using wild capers (ker) and desert dried beans (sangri) stir-fried with mustard oil, fenugreek seeds, dry red chillies, and amchur (dry mango powder)."
+    },
+    {
+      "name": "Mawa Kachori",
+      "description": "An indulgent sweet delicacy created by stuffing crisp fried pastry with sweetened dried evaporated milk (mawa/khoya) and nuts, then dipped in fragrant sugar syrup."
+    }
+  ],
+  "transportation_options": {
+    "arrival": {
+      "airports": [
+        "Jaipur International Airport (JAI) at Sanganer (~12 km south of city center)"
+      ],
+      "railway_stations": [
+        "Jaipur Junction (JP) - Main rail terminal well connected by Vande Bharat, Shatabdi, and Superfast express trains",
+        "Gandhinagar Jaipur (GAD) - Suburban junction serving South and East Jaipur",
+        "Durgapura (DPA) - Station situated near the airport corridor"
+      ],
+      "bus_terminals": [
+        "Sindhi Camp Central Bus Stand (central hub for RSRTC state buses and interstate Volvo luxury services)",
+        "Narayan Singh Circle (stopping point for Delhi and Agra bound buses)"
+      ]
+    },
+    "local_transit": [
+      "Jaipur Metro (Pink Line connecting Mansarovar to Badi Chaupar in the heart of the walled old city)",
+      "Low-floor city buses operated by JCTSL connecting suburban nodes and tourist sights",
+      "Auto-rickshaws and battery-operated e-rickshaws (especially convenient within the narrow walled city lanes)",
+      "App-based cab hailing services (Uber, Ola) and prepaid tourist taxis",
+      "Rajasthan Tourism Development Corporation (RTDC) conducted city sightseeing coach tours"
+    ]
+  },
+  "travel_tips": [
+    "Purchase a Rajasthan Department of Archaeology 'Composite Ticket' at the first government monument you visit to save money and skip multiple ticket queues across Amer Fort, Hawa Mahal, Jantar Mantar, Albert Hall, and Nahargarh Fort.",
+    "Entry to State Department monuments is completely free on 30 March (Rajasthan Diwas), 18 April (World Heritage Day), 18 May (World Museum Day), and 27 September (World Tourism Day).",
+    "Wear sturdy walking shoes with good traction, as navigating Amer Fort and Nahargarh involves climbing steep cobbled slopes and historic stone ramparts.",
+    "Bargain politely while shopping for bandhani fabrics, blue pottery, and silver jewelry in Bapu Bazaar and Johari Bazaar, where prices are frequently negotiable.",
+    "Summer months (April to June) bring dry, blistering heat exceeding 42°C; early morning visits and evening strolls are highly recommended during this period."
+  ],
+  "attractions": [
+    {
+      "attraction_id": "jpr_001",
+      "name": "Amer Fort (Amber Palace)",
+      "destination": "Jaipur",
+      "area_or_location": "Amer, Jaipur",
+      "category": "historical",
+      "description": "A magnificent hillside fortress and UNESCO World Heritage Site overlooking the serene waters of Maota Lake, Amer Fort served as the fortified seat of the Kachwaha Rajput rulers before Jaipur's foundation. Constructed with yellow and pink sandstone and white marble, the complex features sprawling courtyards, the opulent Sheesh Mahal (Palace of Mirrors) adorned with imported convex Belgian glass, the Diwan-e-Khas, and the ornate Ganesh Pol gateway.",
+      "visitor_interests": [
+        "unesco_heritage",
+        "palace_architecture",
+        "mirror_work",
+        "panoramic_views",
+        "light_and_sound_show"
+      ],
+      "estimated_visit_duration": "2.5 - 3.5 hours",
+      "entry_fee_inr": 100,
+      "opening_hours": "08:00 - 17:30, 18:30 - 21:15",
+      "transportation_information": "Located 11 km north of Jaipur on Delhi-Jaipur highway. Reachable by AC city buses from Hawa Mahal/Badi Chaupar, app cabs, or autos. Jeeps and golf carts ferry tourists from the base parking area to the fort courtyard.",
+      "budget_category": "budget",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_002",
+      "name": "Hawa Mahal (Palace of Winds)",
+      "destination": "Jaipur",
+      "area_or_location": "Badi Chaupar, Walled Old City",
+      "category": "historical",
+      "description": "Constructed in 1799 by Maharaja Sawai Pratap Singh and designed by Lal Chand Ustad, Hawa Mahal is a five-story crown-shaped palace made of red and pink sandstone. Its striking honeycomb facade incorporates 953 intricate casements (jharokhas) with carved stone latticework that allowed royal purdah ladies to discreetly observe bustling street life and festive processions while venturi breezes kept the interior naturally cool.",
+      "visitor_interests": [
+        "latticework",
+        "iconic_facade",
+        "street_vistas",
+        "rajput_architecture",
+        "photography"
+      ],
+      "estimated_visit_duration": "1 - 1.5 hours",
+      "entry_fee_inr": 50,
+      "opening_hours": "09:00 - 17:00",
+      "transportation_information": "Located directly on the Badi Chaupar intersection. Badi Chaupar metro station (Pink Line) is just 200 meters away; city buses and e-rickshaws stop directly in front.",
+      "budget_category": "budget",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_003",
+      "name": "City Palace",
+      "destination": "Jaipur",
+      "area_or_location": "Tulsi Marg, Gangori Bazaar, Old City",
+      "category": "historical",
+      "description": "A sprawling 18th-century royal palace complex in the heart of the walled city, founded by Maharaja Sawai Jai Singh II and continuously expanded. A harmonious synthesis of Rajput, Mughal, and European architecture, it houses the Mubarak Mahal textile museum, the Armoury Museum with royal weaponry, the famous Pritam Niwas Chowk with four painted season gateways, and the Chandra Mahal, which remains the private residence of the titular Jaipur royal family.",
+      "visitor_interests": [
+        "royal_residence",
+        "textile_museum",
+        "historic_weaponry",
+        "decorative_courtyards",
+        "art_galleries"
+      ],
+      "estimated_visit_duration": "2 - 3 hours",
+      "entry_fee_inr": null,
+      "opening_hours": "09:30 - 17:00, 19:00 - 22:00",
+      "transportation_information": "Situated in the Old City center, adjacent to Jantar Mantar. Easily reached on foot from Badi Chaupar or Chhoti Chaupar metro stations, or via e-rickshaws.",
+      "budget_category": "moderate",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_004",
+      "name": "Jantar Mantar",
+      "destination": "Jaipur",
+      "area_or_location": "Gangori Bazaar, near City Palace",
+      "category": "historical",
+      "description": "A UNESCO World Heritage Site, Jantar Mantar is an extraordinary astronomical observatory built between 1728 and 1734 by Maharaja Sawai Jai Singh II. Comprising nineteen monumental stone and brass architectural instruments, it includes the Brihat Samrat Yantra—the world's largest stone sundial, standing 27 meters tall and capable of measuring local solar time to an accuracy of two seconds.",
+      "visitor_interests": [
+        "astronomy",
+        "unesco_heritage",
+        "scientific_instruments",
+        "historic_engineering"
+      ],
+      "estimated_visit_duration": "1 - 1.5 hours",
+      "entry_fee_inr": 50,
+      "opening_hours": "09:00 - 17:00",
+      "transportation_information": "Located right next to the entrance gates of City Palace in central Jaipur. 500 meters from Badi Chaupar metro station.",
+      "budget_category": "budget",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_005",
+      "name": "Albert Hall Museum (Government Central Museum)",
+      "destination": "Jaipur",
+      "area_or_location": "Ram Niwas Garden, Adarsh Nagar",
+      "category": "museum",
+      "description": "The oldest museum in Rajasthan, housed within a striking Indo-Saracenic building designed by Sir Samuel Swinton Jacob and opened in 1887. Set within Ram Niwas Garden, it exhibits a comprehensive collection of miniature paintings, Persian carpets, ivory sculptures, antique coins, musical instruments, metalwork, and an authentic Egyptian mummy dating to the Ptolemaic era. The facade is illuminated with spectacular multicolored lights each evening.",
+      "visitor_interests": [
+        "indo_saracenic_architecture",
+        "egyptian_antiquities",
+        "miniature_paintings",
+        "historical_artifacts",
+        "night_illumination"
+      ],
+      "estimated_visit_duration": "1.5 - 2.5 hours",
+      "entry_fee_inr": 40,
+      "opening_hours": "09:00 - 17:00, 19:00 - 22:00",
+      "transportation_information": "Situated at the southern fringe of the walled city in Ram Niwas Garden. Easily reachable by auto, app taxi, or city bus from Ajmeri Gate or MI Road.",
+      "budget_category": "budget",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_006",
+      "name": "Nahargarh Fort",
+      "destination": "Jaipur",
+      "area_or_location": "Aravalli Hills, overlooking Jaipur City",
+      "category": "historical",
+      "description": "Standing on the rugged ridge of the Aravalli Hills, Nahargarh Fort formed a formidable defensive ring around Jaipur alongside Amer and Jaigarh. Built in 1734 by Sawai Jai Singh II, it houses the Madhavendra Bhawan—a two-story palace suite designed with identical royal quarters for nine queens connected by winding corridors—and provides breathtaking panoramic sunset vistas overlooking the Pink City grid.",
+      "visitor_interests": [
+        "hilltop_forts",
+        "sunset_views",
+        "frescoes",
+        "city_panoramas",
+        "sculpture_park"
+      ],
+      "estimated_visit_duration": "2 - 3 hours",
+      "entry_fee_inr": 50,
+      "opening_hours": "10:00 - 17:30",
+      "transportation_information": "Located ~15 km by winding hill road from the city center, or accessible via a steep foot trail from the Nahargarh road base. Best visited by hired taxi, auto, or private vehicle with return waiting arranged.",
+      "budget_category": "budget",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_007",
+      "name": "Jaigarh Fort",
+      "destination": "Jaipur",
+      "area_or_location": "Cheel ka Teela (Hill of Eagles), Amer",
+      "category": "historical",
+      "description": "A rugged medieval military fortress built in 1726 by Maharaja Sawai Jai Singh II to defend Amer Palace, to which it is linked via subterranean fortified passages. Known as the 'Victory Fort', it houses the legendary 'Jaivana'—the world's largest cannon on wheels manufactured in 1720—an ancient weapons armoury, and a sprawling water harvesting reservoir system.",
+      "visitor_interests": [
+        "military_fortifications",
+        "historic_artillery",
+        "underground_passages",
+        "aravalli_views"
+      ],
+      "estimated_visit_duration": "1.5 - 2 hours",
+      "entry_fee_inr": 70,
+      "opening_hours": "09:00 - 17:00",
+      "transportation_information": "Located 15 km north of Jaipur along the hilltop overlooking Amer Fort. Reachable by car, taxi, or walking up the connected hill passage from Amer Fort.",
+      "budget_category": "budget",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_008",
+      "name": "Jal Mahal (Water Palace)",
+      "destination": "Jaipur",
+      "area_or_location": "Man Sagar Lake, Amer Road",
+      "category": "nature",
+      "description": "An exquisite 18th-century palace built of pink sandstone appearing to float serenely in the center of Man Sagar Lake. Constructed during the reign of Maharaja Madho Singh I as a pleasure pavilion and hunting lodge, the five-story structure features four submerged underwater levels when the lake is full. Visitors admire the stunning reflections from the paved lakeside promenade.",
+      "visitor_interests": [
+        "water_architecture",
+        "scenic_views",
+        "birdwatching",
+        "evening_promenades",
+        "photography"
+      ],
+      "estimated_visit_duration": "45 minutes - 1 hour",
+      "entry_fee_inr": 0,
+      "opening_hours": "Open 24 hours (Lakeside promenade best experienced 06:00 - 18:30)",
+      "transportation_information": "Located 4 km north of Jaipur along the Amer Road. Easily stopped at en route between Hawa Mahal and Amer Fort via city bus, auto, or cab.",
+      "budget_category": "free",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_009",
+      "name": "Birla Mandir (Laxmi Narayan Temple)",
+      "destination": "Jaipur",
+      "area_or_location": "Tilak Nagar, base of Moti Dungri Hill",
+      "category": "religious",
+      "description": "A modern Hindu temple built in 1988 by the Industrial B.M. Birla Foundation entirely from pristine white makrana marble. Dedicated to Lord Vishnu (Narayan) and his consort Goddess Lakshmi, the temple features sculpted reliefs of mythological events, marble carvings depicting great philosophers and historical figures, and glowing evening illumination.",
+      "visitor_interests": [
+        "marble_carvings",
+        "spiritual_tranquility",
+        "religious_art",
+        "landscaped_gardens"
+      ],
+      "estimated_visit_duration": "45 minutes - 1 hour",
+      "entry_fee_inr": 0,
+      "opening_hours": "06:00 - 12:00, 15:00 - 21:00",
+      "transportation_information": "Located in central-south Jaipur below Moti Dungri. Served by auto-rickshaws, cabs, and city buses along Jawaharlal Nehru Marg.",
+      "budget_category": "free",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    },
+    {
+      "attraction_id": "jpr_010",
+      "name": "Patrika Gate (Jawahar Circle)",
+      "destination": "Jaipur",
+      "area_or_location": "Jawahar Circle Garden, Malviya Nagar",
+      "category": "historical",
+      "description": "The southern ceremonial gateway to Jaipur situated at the entrance of Jawahar Circle—reputedly Asia's largest circular park. The monumental gateway is celebrated for its nine archways decorated with hand-painted frescoes depicting Rajasthani folklore, architectural landmarks, battle scenes, and vibrant floral motifs.",
+      "visitor_interests": [
+        "frescoes",
+        "colorful_arches",
+        "photography",
+        "circular_park",
+        "musical_fountain"
+      ],
+      "estimated_visit_duration": "1 - 1.5 hours",
+      "entry_fee_inr": 0,
+      "opening_hours": "Open 24 hours",
+      "transportation_information": "Located in Malviya Nagar along JLN Marg, just 2.5 km from Jaipur International Airport. Easily reached by auto, taxi, or low-floor bus.",
+      "budget_category": "free",
+      "source_url": "https://www.tourism.rajasthan.gov.in/",
+      "last_verified": "2026-11-07",
+      "verification_status": "verified"
+    }
+  ]
+}
